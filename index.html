@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AppFit: your product's week, in one summary</title>
+<meta name="description" content="AppFit pulls your product data into one weekly summary. Pick a focus, connect your analytics, and your whole team sees the numbers that matter, every week.">
+<link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,800&amp;display=swap">
+<link rel="stylesheet" href="styles.css">
+<script src="main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header" id="top">
+  <nav class="nav container" aria-label="Main">
+    <a href="#top" aria-label="AppFit home"><img src="assets/logo.svg" alt="AppFit" width="123" height="30"></a>
+    <div class="nav-links">
+      <a class="nl" href="#how">How it works</a>
+      <a class="nl" href="#timeline">Progress</a>
+      <a class="nl" href="#features">Features</a>
+      <a class="nl" href="#mobile">Mobile</a>
+    </div>
+    <div class="nav-cta">
+      <a class="btn btn-sm btn-ghost" href="https://itsamatterofflow.github.io/appfit-prototype/">Sign in</a>
+      <a class="btn btn-sm btn-green" href="https://itsamatterofflow.github.io/appfit-prototype/">Get started <span class="arr" aria-hidden="true">→</span></a>
+    </div>
+  </nav>
+
+  <section class="hero container" aria-labelledby="hero-title">
+    <div class="hero-copy">
+      <div class="pill w" style="animation-delay: 0ms"><span class="dot pulse"></span>Weekly metrics for product teams</div>
+      <h1 id="hero-title">
+        <span class="w" style="animation-delay: 80ms">Know</span> <span class="w" style="animation-delay: 140ms">what</span> <span class="w" style="animation-delay: 200ms">moved</span> <span class="w hl" style="animation-delay: 260ms">this week</span><span class="w" style="animation-delay: 320ms">,</span> <span class="w" style="animation-delay: 380ms">without</span> <span class="w" style="animation-delay: 440ms">the digging.</span>
+      </h1>
+      <p class="hero-sub w" style="animation-delay: 520ms">AppFit pulls your product data into one weekly summary. Pick a focus, connect your analytics, and your whole team sees the numbers that matter, every week.</p>
+      <div class="row w" style="animation-delay: 600ms">
+        <a class="btn btn-green" href="https://itsamatterofflow.github.io/appfit-prototype/">Get started <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="#how">See how it works</a>
+      </div>
+      <p class="hero-note w" style="animation-delay: 680ms">Works with Amplitude and Segment. Get set up in three steps.</p>
+    </div>
+
+    <div class="stage" id="stage">
+      <div class="rise">
+        <div class="mock" id="mock">
+          <div class="mock-rail" aria-hidden="true">
+            <img src="assets/mark.svg" alt="" width="28" height="23">
+            <span class="on"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#13E27F" stroke-width="2.2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
+            <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8d91b5" stroke-width="2" stroke-linecap="round"><path d="M3 17l6-6 4 4 8-8"/></svg></span>
+            <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8d91b5" stroke-width="2" stroke-linecap="round"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4"/></svg></span>
+            <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8d91b5" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></span>
+          </div>
+          <div class="mock-main">
+            <div class="mock-head">
+              <p class="mock-title">Summary</p>
+              <span class="avatar" aria-hidden="true">M</span>
+            </div>
+            <div class="tile focus-tile">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="#4152d8" aria-hidden="true"><path d="M12 2l3 6.5 7 .8-5.2 4.8 1.5 7L12 17.6 5.7 21.1l1.5-7L2 9.3l7-.8z"/></svg>
+              <div><p class="t-strong">Current Focus</p><p class="t-small">Acquiring new users</p></div>
+            </div>
+            <div class="tile metric-tile">
+              <div class="metric-top">
+                <div><p class="t-strong">Focused Metric: Installs</p><p class="t-small" id="range-label">Jan 1 to Jan 7, 2026</p></div>
+                <div class="segs" role="group" aria-label="Time range" id="ranges">
+                  <button type="button" data-range="1D" aria-pressed="false">1D</button>
+                  <button type="button" data-range="1W" aria-pressed="true">1W</button>
+                  <button type="button" data-range="1M" aria-pressed="false">1M</button>
+                </div>
+              </div>
+              <div class="metric-val">
+                <p class="big" id="range-total" aria-live="polite">1,284</p>
+                <span class="up">▲ <span id="range-delta">8%</span></span>
+              </div>
+              <svg class="chart" viewBox="0 0 400 140" role="img" aria-label="Installs trend line, going up over the period">
+                <defs><linearGradient id="af" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4152d8" stop-opacity=".28"/><stop offset="1" stop-color="#4152d8" stop-opacity="0"/></linearGradient></defs>
+                <path id="chart-area" fill="url(#af)"/>
+                <path id="chart-line" class="draw" fill="none" stroke="#4152d8" stroke-width="3" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="float float-join bob" aria-hidden="true">
+        <span class="avatar">J</span>
+        <span><b>Johnny</b> joined your team<br><span class="t-small">2m</span></span>
+      </div>
+      <div class="float float-conn bob2" aria-hidden="true">Amplitude connected ✓</div>
+    </div>
+  </section>
+</header>
+
+<main id="main">
+  <section class="ticker" aria-label="Metrics AppFit can track">
+    <ul class="ticker-track" id="ticker">
+      <li>Installs</li><li>Sign Ups</li><li>New Trials</li><li>Weekly Active Users</li><li>Retention</li><li>Revenue</li><li>Paid Conversions</li><li>Session Length</li><li>Churn</li><li>Daily Active Users</li><li>Feature Adoption</li><li>Referrals</li>
+    </ul>
+  </section>
+
+  <section id="how" class="container section">
+    <div class="intro rv">
+      <p class="eyebrow">How it works</p>
+      <h2 class="h2">From sign up to your first summary in three steps</h2>
+      <p class="lead">No dashboards to build. Tell AppFit what you care about and it lines up the right metrics for you.</p>
+    </div>
+    <div class="how-grid" id="how-grid">
+      <div class="tabs" role="tablist" aria-label="Set up steps">
+        <button class="tab rv" type="button" role="tab" id="tab-0" aria-controls="panel-0" aria-selected="true">
+          <span class="tab-head"><span class="num">1</span><span class="tab-title">Tell us about your product</span></span>
+          <span class="tab-body">Answer a few quick questions: your industry, platforms and what the team is focused on right now.</span>
+          <span class="progress" aria-hidden="true"></span>
+        </button>
+        <button class="tab rv" type="button" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="false" tabindex="-1">
+          <span class="tab-head"><span class="num">2</span><span class="tab-title">Connect a source</span></span>
+          <span class="tab-body">Link Amplitude or Segment. AppFit reads your events and suggests metrics that match your focus.</span>
+          <span class="progress" aria-hidden="true"></span>
+        </button>
+        <button class="tab rv" type="button" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false" tabindex="-1">
+          <span class="tab-head"><span class="num">3</span><span class="tab-title">Read your summary</span></span>
+          <span class="tab-body">Every week, see your focused metrics, what changed and what your team did, all on one screen.</span>
+          <span class="progress" aria-hidden="true"></span>
+        </button>
+      </div>
+
+      <div class="panel-wrap">
+        <div class="panel panel-card" role="tabpanel" id="panel-0" aria-labelledby="tab-0">
+          <p class="panel-title" style="text-align: center">Tell Us About Your Product</p>
+          <p class="t-strong" style="font-size: 14px; font-weight: 500">What is the primary focus right now?</p>
+          <div class="chips" id="chips">
+            <button class="chip" type="button" aria-pressed="true">Acquire more users</button>
+            <button class="chip" type="button" aria-pressed="false">Create more engagement</button>
+            <button class="chip" type="button" aria-pressed="false">Optimize revenue</button>
+            <button class="chip" type="button" aria-pressed="false">Retain users</button>
+            <button class="chip" type="button" aria-pressed="false">Maintain the current state</button>
+          </div>
+          <span class="fake-btn">Continue</span>
+        </div>
+
+        <div class="panel sources" role="tabpanel" id="panel-1" aria-labelledby="tab-1" hidden>
+          <div class="source">
+            <span class="source-ic" aria-hidden="true">A</span>
+            <span class="source-text"><span class="source-name">Amplitude</span><span class="source-desc" data-desc="Product analytics events">Connected. Events are syncing.</span></span>
+            <button class="connect" type="button" aria-pressed="true">Connected ✓</button>
+          </div>
+          <div class="source">
+            <span class="source-ic" aria-hidden="true">S</span>
+            <span class="source-text"><span class="source-name">Segment</span><span class="source-desc" data-desc="Customer data from every source">Customer data from every source</span></span>
+            <button class="connect" type="button" aria-pressed="false">Connect</button>
+          </div>
+          <p class="on-navy-note">Connect both to see all your data in one place.</p>
+        </div>
+
+        <div class="panel summary-card" role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>
+          <p class="panel-title">Weekly Summary</p>
+          <div class="sum-row"><span class="sq"></span><span class="sum-name">Installs</span><span class="sum-val">1,284</span><span class="badge pos">▲ 8%</span></div>
+          <div class="sum-row"><span class="sq"></span><span class="sum-name">Sign Ups</span><span class="sum-val">642</span><span class="badge pos">▲ 5%</span></div>
+          <div class="sum-row"><span class="sq"></span><span class="sum-name">New Trials</span><span class="sum-val">118</span><span class="badge neg">▼ 3%</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" class="grey">
+    <div class="container section split">
+      <div class="tl-copy rv">
+        <p class="eyebrow">Grows with your data</p>
+        <h2 class="h2">Useful on day one. Better every week after.</h2>
+        <p class="lead">The longer your team uses AppFit, the more your summary can tell you.</p>
+        <label for="era">Time with AppFit: <span id="era-label">1 week</span></label>
+        <input id="era" type="range" min="0" max="3" step="1" value="2" aria-valuetext="1 week">
+        <div class="eras" id="eras">
+          <button class="era-btn" type="button" aria-pressed="false">First time</button>
+          <button class="era-btn" type="button" aria-pressed="false">1 day</button>
+          <button class="era-btn" type="button" aria-pressed="true">1 week</button>
+          <button class="era-btn" type="button" aria-pressed="false">1 year</button>
+        </div>
+        <div class="era-card" id="era-card">
+          <p class="era-title" id="era-title">After one week</p>
+          <p class="era-body" id="era-body">Trends start to show. Your summary points out what went up, what went down and who changed what.</p>
+        </div>
+      </div>
+      <div class="bars-card rv">
+        <div class="bars-head">
+          <div><p class="bars-title">New Installs</p><p class="bars-sub" id="era-range">Last 7 days</p></div>
+          <div class="avg"><p class="avg-label">AVERAGE</p><p class="avg-val" id="era-avg">1,284</p></div>
+        </div>
+        <div class="bars" id="bars" role="img" aria-label="Bar chart of new installs, last 7 days, average 1,284">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+          <div class="empty" id="bars-empty" hidden>No data yet. Connect a source and your first numbers show up here.</div>
+        </div>
+        <div class="bars-axis"><span id="era-start">Day 1</span><span id="era-end">Day 7</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="container section">
+    <div class="intro rv">
+      <p class="eyebrow">Features</p>
+      <h2 class="h2">Everything your team needs to stay on the same page</h2>
+    </div>
+    <div class="features">
+      <article class="card rv">
+        <span class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg></span>
+        <h3>Focused metrics</h3>
+        <p>Pick the one or two numbers that tell you your focus is working. They sit at the top of every summary.</p>
+      </article>
+      <article class="card rv">
+        <span class="ic g" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></span>
+        <h3>Weekly summary</h3>
+        <p>One screen shows what moved this week, with 1 day and 1 week views you can flip through.</p>
+      </article>
+      <article class="card rv">
+        <span class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4"/></svg></span>
+        <h3>Activity feed</h3>
+        <p>See who joined, which sources were added and what changed, so nobody asks in chat.</p>
+      </article>
+      <article class="card rv">
+        <span class="ic g" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/></svg></span>
+        <h3>Goals</h3>
+        <p>Set a target for a metric and track progress week by week alongside the rest of your data.</p>
+      </article>
+      <article class="card rv">
+        <span class="ic" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg></span>
+        <h3>Team access</h3>
+        <p>Invite teammates as Admins or Viewers. Everyone sees the same numbers with the right level of control.</p>
+      </article>
+      <article class="card rv">
+        <span class="ic g" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg></span>
+        <h3>Custom metrics</h3>
+        <p>Build a metric from your connected events, or combine two metrics into a computed one.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="mobile" class="mobile">
+    <div class="container section split">
+      <div class="phone-wrap rv">
+        <div class="phone" aria-hidden="true">
+          <div class="screen">
+            <div class="screen-top"><img src="assets/logo.svg" alt="" width="98" height="24"></div>
+            <div class="screen-body">
+              <p class="panel-title">Weekly Summary</p>
+              <div class="tile phone-tile">
+                <p class="t-strong">Sign Ups</p>
+                <p style="font-size: 24px">1,284</p>
+                <svg viewBox="0 0 400 140" style="width: 100%; height: 70px"><path id="phone-area" fill="#eceefb"/><path id="phone-line" class="draw" fill="none" stroke="#4152d8" stroke-width="5"/></svg>
+              </div>
+              <div class="activity">
+                <p class="t-strong" style="font-size: 14px">Activity</p>
+                <div class="toast" style="animation-delay: 0s"><span class="avatar" style="background: #58a6f0">J</span><span>Johnny Appleseed joined your team.</span></div>
+                <div class="toast" style="animation-delay: 3s"><span class="avatar" style="background: #4152d8">A</span><span>You added Amplitude as a Connector.</span></div>
+                <div class="toast" style="animation-delay: 6s"><span class="avatar" style="background: #0a7159">P</span><span>Priya set a goal for Sign Ups.</span></div>
+              </div>
+            </div>
+            <div class="tabbar">
+              <span class="on"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3 17l6-6 4 4 8-8"/></svg></span>Summary</span>
+              <span><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7"/></svg></span>Metrics</span>
+              <span><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4"/></svg></span>Activity</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mobile-copy rv">
+        <p class="eyebrow">On your phone</p>
+        <h2 class="h2">Check the week from anywhere</h2>
+        <p class="lead">Your weekly summary goes where you go. Check your focused metrics and team activity before stand-up, without opening a laptop.</p>
+        <ul class="checks">
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#13E27F" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Jump between your summary, metrics and activity in one tap</li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#13E27F" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>See today or the whole week at a glance</li>
+          <li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#13E27F" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Know right away when a teammate joins or a source connects</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta section" style="padding-left: 32px; padding-right: 32px">
+    <div class="cta-card rv">
+      <img class="bob" src="assets/mark.svg" alt="" width="64" height="53">
+      <h2>Start your first weekly summary today</h2>
+      <p>Pick your focus, connect your analytics and see your first numbers in a day.</p>
+      <div class="row">
+        <a class="btn btn-green" href="https://itsamatterofflow.github.io/appfit-prototype/">Get started <span class="arr" aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="#how">See how it works</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <img src="assets/logo.svg" alt="AppFit" width="115" height="28">
+    <nav aria-label="Footer">
+      <a class="nl" href="#how">How it works</a>
+      <a class="nl" href="#features">Features</a>
+      <a class="nl" href="#mobile">Mobile</a>
+      <a class="nl" href="https://itsamatterofflow.github.io/appfit-prototype/">Sign in</a>
+    </nav>
+    <p>© 2026 AppFit. All rights reserved.</p>
+  </div>
+</footer>
+</body>
+</html>
